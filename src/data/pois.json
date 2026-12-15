@@ -104,6 +104,45 @@
         "type": "Point",
         "coordinates": [9.775279, 54.629599]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi9",
+        "name": "Spielplatz Dollrottfeld",
+        "anschrift": "Dollrottholz 2, 24392 Süderbrarup",
+        "type": "Tannenbaum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.802730005650684, 54.645000592159704]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi10",
+        "name": "Ohlsenhaus",
+        "anschrift": "Groß Brebel 44, 24392 Süderbrarup",
+        "type": "Tannenbaum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.73602883219182, 54.63858397097455]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "poi11",
+        "name": "Marktplatz Süderbrarup",
+        "anschrift": "Am Markt 6, 24392 Süderbrarup",
+        "type": "Tannenbaum"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.780058, 54.636794]
+      }
     }
   ]
 }
